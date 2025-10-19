@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gesture Cricket</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<header style="display: flex;">
+    <div class="gradient-circle"></div>
+    <div class="p-container-in-header">
+        <p style="color: white; font-size: clamp(12px, 5vw, 2rem); font-family: monospace; align-self: center; justify-self: center;">Online Gexture Cricket</p>
+    </div>
+</header>
+<body>
+    
+    <div class="first-container box" id="first-container">
+        <p style="font-size: 1.3rem; text-align: center;">Welcome to the Online Gesture Cricket Game! Also known as Head-Tail, rekindle your childhood memories.</p>
+
+        <div class="play-button" id="play-button">
+            <p style="font-weight: bolder; font-size:3rem;">PLAY!</p>
+        </div>
+
+        <a href="https://www.youtube.com/@Imperialistic404" style="margin: 0; position: absolute; bottom: 0;">Learn More</a>
+    </div>
+
+    <div class="second-container box" id="second-container">
+        <p class="head-or-tail">Heads or Tails?</p>
+
+        <div class="toss-btn-container">
+            <div class="toss-button" id="heads">
+                <p style="font-weight: bolder; font-size:3rem;;">Heads</p>
+            </div>
+            <div class="toss-button" id="tails">
+                <p style="font-weight: bolder; font-size:3rem;">Tails</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="third-container box" id="third-container">
+        <p style="font-size: 1.5rem; text-align: center;">Would you like to Bat, or would you like to ball?</p>
+
+        <div class="choice-btn-container">
+            <div class="choice-button" id="batting">
+                <p style="font-weight: bolder; font-size:3rem;;">Batting</p>
+            </div>
+            <div class="choice-button" id="balling">
+                <p style="font-weight: bolder; font-size:3rem;">Balling</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="fourth-container box" id="fourth-container">
+        <div class="box4-text-container">
+            <p style="font-weight: 600; font-size: 1.5rem; text-align: center;" id="show-play">Selective Text</p>
+            <p style="font-weight: bold; font-size: 2rem;" id="user-score">Your Score: </p>
+            <p style="font-weight: bold; font-size: 2rem;" id="ai-score">AI's Score: </p>
+            <p style="font-weight: bold; font-size: 2rem;" id="target">In Progress</p>
+        </div>
+
+        <div class="inning-btn-container">
+            <div class="inning-button" id="one-runs">
+                <p style="font-weight: bolder; font-size:3rem;">1</p>
+                <p style="font-weight: bold; font-size:1rem; transform: translateY(-50%);">one</p>
+            </div>
+            <div class="inning-button" id="two-runs">
+                <p style="font-weight: bolder; font-size:3rem;">2</p>
+                <p style="font-weight: bold; font-size:1rem; transform: translateY(-50%);">two</p>
+            </div>
+            <div class="inning-button" id="three-runs">
+                <p style="font-weight: bolder; font-size:3rem;">3</p>
+                <p style="font-weight: bold; font-size:1rem; transform: translateY(-50%);">three</p>
+            </div>
+            <div class="inning-button" id="four-runs">
+                <p style="font-weight: bolder; font-size:3rem;">4</p>
+                <p style="font-weight: bold; font-size:1rem; transform: translateY(-50%);">four</p>
+            </div>
+            <div class="inning-button" id="five-runs">
+                <p style="font-weight: bolder; font-size:3rem;">5</p>
+                <p style="font-weight: bold; font-size:1rem; transform: translateY(-50%);">five</p>
+            </div>
+            <div class="inning-button" id="six-runs">
+                <p style="font-weight: bolder; font-size:3rem;">6</p>
+                <p style="font-weight: bold; font-size:1rem; transform: translateY(-50%);">six</p>
+            </div>
+        </div>
+
+        <p style="font-weight: 600; text-align: center;" id="extra-info"><br><br></p>
+    </div>
+
+    <div class="fifth-container box" id="fifth-container">
+        <p id="final-verdict" style="font-weight: bolder; font-size:1rem; text-align: center;">Win or Lose?</p>
+        <p id="stats" style="font-weight: bold; font-size:1rem; text-align: center;">Stats</p>
+        <div class="play-again-button" style="font-weight: bold; font-size:1rem;">
+            <a href="index.html" style="font-weight: bolder; font-size:3rem; font-style: normal;">Play Again</a>
+        </div>
+    </div>
+</body>
+</html>
